@@ -1,0 +1,5 @@
+Java --> Exception Handling
+         try-catch
+         un checked exceptions --> ArithemticException, ArrayIndexOutOfBoundsException, InputMisMatchException, NullPointerException
+
+Css --> BootStrap class --> carousel,slide, carousel-indicators, carousel-inner, carousel-item, carousel-control-prev|next
