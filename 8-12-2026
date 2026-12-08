@@ -1,0 +1,29 @@
+Java --> Collections vs Collection vs Collection Framework
+         We have 18+ Interfaces and 18+ Uitlity Classes in Collection Framework
+         Interfaces:
+         Collection root Interface
+         ---------------------------------------
+         List --> ArrayList, LinkedList, Vector, Stack, CopyOnWriteArrayList
+         Queue --> LinkedList, PriorityQueue
+         Deque  --> ArrayDeque
+         Set  --> HashSet, LinkedHashSet 
+         SortedSet --> TreeSet
+         NavigableSet --> TreeSet
+         --------------------
+         Map --> HashMap, Hashtable, IdentityHashMap, ConcurrentHashMap, WeakHashMap
+         SortedMap --> TreeMap
+         NavigableMap --> TreeMap
+         ----------------------
+         Cursors-->  Enumeration
+                     Iterator
+                     ListIterator
+        --------------------------------
+        Sort Interface --> Comaparable
+                          Comparator
+        ---------------------------------
+        Marked Interface --> Serializable
+                             RandomAccess
+                             Cloneable
+
+CSS --> Bootstrap Classes
+      
