@@ -1,0 +1,4 @@
+Java --> How to define threads  --> by extends thread class
+                                    by implements runnable
+
+Jdbc --> CallableStatement
